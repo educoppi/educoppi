@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Eduardo Coppi — Software Developer | Backend Development · Java · Spring Boot" width="100%">
+<img src="assets/banner.svg" alt="Eduardo Coppi — Software Developer | Backend · Java · Spring Boot" width="100%">
 
 <img src="assets/stats.svg" alt="My GitHub stats" width="100%">
 

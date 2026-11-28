@@ -21,11 +21,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: educoppi/readme-stats@v1
+      - uses: educoppi/readme-cards@main
         with:
           font_path: assets/fonts/aku-kamu.otf
           exclude_langs: 'CSS, HTML, Dockerfile'
           include_private: 'true'
           langs_count: '4'
           hide_border: 'true'
+          scene: space
+          effects: stars
           token: ${{ secrets.STATS_TOKEN }}
