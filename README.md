@@ -49,8 +49,6 @@ Brazilian developer with professional experience building solutions for ERP syst
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<img src="assets/streak.svg" alt="GitHub contribution streak" width="49%">
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/title-contact-light.svg">
   <img src="assets/title-contact-dark.svg" alt="Contact" height="56">
