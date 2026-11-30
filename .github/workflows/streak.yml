@@ -1,0 +1,21 @@
+name: Update streak card
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # every day at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  streak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: educoppi/readme-cards@v1
+        with:
+          card: 'streak'
+          scene: 'space'
+          effects: 'stars'
+          hide_border: 'true'
