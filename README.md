@@ -49,12 +49,12 @@ Brazilian developer with professional experience building solutions for ERP syst
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+<img src="assets/streak.svg" alt="GitHub contribution streak" width="49%">
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/title-contact-light.svg">
   <img src="assets/title-contact-dark.svg" alt="Contact" height="56">
 </picture>
-
-<img src="assets/streak.svg" alt="GitHub contribution streak" width="49%">
 
 <a href="https://www.linkedin.com/in/eduardocoppi2004"><img src="https://img.shields.io/badge/LinkedIn-e83151?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI1IiByPSIyLjIiLz48cmVjdCB4PSIzIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIgcng9Ii41Ii8+PHBhdGggZD0iTTEwIDloMy44djEuOGMuNi0xLjEgMi0yLjEgNC0yLjEgMy42IDAgNC4yIDIuNCA0LjIgNS40VjIxaC00di02LjFjMC0xLjUtLjEtMy4yLTItMy4ycy0yLjIgMS41LTIuMiAzLjFWMjFIMTB6Ii8+PC9zdmc+" alt="LinkedIn"></a>
 <a href="mailto:educoppi8@gmail.com"><img src="https://img.shields.io/badge/Gmail-e83151?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
