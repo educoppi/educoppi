@@ -22,7 +22,7 @@ Brazilian developer with professional experience building solutions for ERP syst
 `2026 – Present`
 - Leading the end-to-end development of a student service platform for the university's student support department.
 - Working under professor mentorship, currently responsible for requirements gathering and system architecture.
-- Responsible for the upcoming implementation, testing, and deployment phases.
+- Responsible for the upcoming implementation, testing, and deployment phases. 
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/title-skills-light.svg">
